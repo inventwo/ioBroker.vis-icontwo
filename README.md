@@ -64,6 +64,7 @@ A complete overview of all icons can be found here (the folder structure is the 
 -->
 ### **WORK IN PROGRESS**
 - (skvarel) Fixed repo checker issue #825
+- (skvarel) Modified: Copyright year
 
 ### 2.11.6 (2026-06-07)
 - (skvarel) Fixed repo checker issue #820
@@ -86,6 +87,8 @@ A complete overview of all icons can be found here (the folder structure is the 
 ## License
 
 The MIT License (MIT)
+
+Copyright (c) 2027 skvarel • <sk@inventwo.com>
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
