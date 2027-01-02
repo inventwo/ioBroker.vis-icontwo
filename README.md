@@ -64,7 +64,7 @@ A complete overview of all icons can be found here (the folder structure is the 
 -->
 ### **WORK IN PROGRESS**
 - (skvarel) Fixed repo checker issue #825
-- (skvarel) Modified: Copyright year
+- (skvarel) Modified copyright year
 
 ### 2.11.6 (2026-06-07)
 - (skvarel) Fixed repo checker issue #820
